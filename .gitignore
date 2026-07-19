@@ -1,0 +1,6 @@
+# ai-ethics-constitution — ignorati questi file
+__pycache__/
+*.pyc
+.env
+*.log
+*.tmp
