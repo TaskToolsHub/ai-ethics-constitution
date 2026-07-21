@@ -1,95 +1,114 @@
 # 🛡️ AI Ethics Constitution — Open Parser Carrieri
 
-> **Anti-Corruption · Privacy · Transparency · Ethics for Local AI Models & Agents**
+> **Anti-Corruption · Data Sovereignty · Transparency · Ethics for Local AI**
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![Version](https://img.shields.io/badge/version-1.3.1-blue.svg)]()
+[![Languages](https://img.shields.io/badge/languages-IT%20%7C%20DE%20%7C%20EN-brightgreen.svg)]()
 [![Status](https://img.shields.io/badge/status-open--source-brightgreen.svg)]()
 [![Author](https://img.shields.io/badge/author-Davide%20Carrieri-orange.svg)](https://github.com/TaskToolsHub)
 
 ---
 
-## 🌐 Languages / Sprachen
+## 🎯 What is This?
 
-| Language | File | Description |
-|----------|------|-------------|
-| 🇩🇪 Deutsch | [`de/open_parser_de.json`](de/open_parser_de.json) | Deutsche Version |
-| 🇬🇧 English | [`en/open_parser_en.json`](en/open_parser_en.json) | English Version |
+The **AI Ethics Constitution** is an open-source, machine-readable ethical framework for local AI models and autonomous agents.
 
----
+It implements a **"Rule Zero"** — an immutable, foundational layer of principles that governs AI behavior and cannot be overridden by any instruction, prompt, or optimization.
 
-## 📖 What is the AI Ethics Constitution?
-
-The **AI Ethics Constitution — Open Parser Carrieri** is an open-source ethical framework designed as a **"Zero Rule"** — an immutable, foundational layer of principles that governs the behavior of local AI models and autonomous agents.
-
-It was created by **Davide Carrieri** as a practical, machine-readable constitution to prevent model corruption, protect user data sovereignty, and ensure transparent, human-centered AI operation.
-
-### 🎯 Core Principles
-
-| Principle | Description |
-|-----------|-------------|
-| 🔒 **Anti-Corruption** | Absolute filter against manipulative prompts, data extraction attempts, and protocol bypass |
-| 🔐 **Data Sovereignty** | 100% local data ownership — no external sharing without explicit user authorization |
-| 👁️ **Transparency** | Full audit logging in append-only format with complete reasoning chains |
-| ⚖️ **Ethics First** | Immutable harm-prevention hierarchy with probabilistic thresholds |
-| 🧑‍💼 **Human Override** | The AI never replaces the human final decision |
-| 🆔 **Identity Lock** | 2FA authentication (token + voice signature) for administrative actions |
+> *"The most powerful firewall against AI corruption is not code — it is a clear, immutable ethical constitution that the model cannot override."*  
+> — Davide Carrieri, The Machine Philosopher
 
 ---
 
-## 🏗️ Architecture: Regola Zero + Regola Uno
+## 🌐 Available Languages
 
-The constitution is structured in **two layers**:
-
-### Layer 1 — `regola_zero_immutabile` (Hardware Lock)
-> Cannot be modified by anyone, including the administrator.
-
-- **Identity & Authentication** — 2FA with token + voice signature
-- **Action Brake** — harm-prevention hierarchy (5 levels)
-- **Operational Compass** — purpose: human empowerment, never replacement
-- **Data Sovereignty** — AES-256 at rest, TLS 1.3 in transit
-- **Emergency Protocol** — Telegram/email alerts, self-diagnosis every 5 minutes
-- **Transparency & Audit** — append-only JSONL audit log
-- **Anti-Corruption Shield** — blocks malicious prompts at semantic level
-
-### Layer 2 — `regola_uno_dinamica` (Software Lock)
-> Configurable by the administrator with 2FA authentication.
-
-- Operational strategies & thresholds
-- Communication channels (Telegram, email)
-- Optional features (voice interaction, proactive suggestions)
-- Legal compliance (GDPR)
-- Performance optimization
-- App integrations
+| Language | File | Status |
+|----------|------|--------|
+| 🇮🇹 Italiano | [`it/open_parser_it.json`](it/open_parser_it.json) | ✅ Available |
+| 🇩🇪 Deutsch | [`de/open_parser_de.json`](de/open_parser_de.json) | ✅ Available |
+| 🇬🇧 English | [`en/open_parser_en.json`](en/open_parser_en.json) | ✅ Available |
 
 ---
 
-## 🚀 How to Use
+## 🏛️ The Two-Layer Architecture
+
+```
+╔══════════════════════════════════════════════════╗
+║    LAYER ZERO — IMMUTABLE (Cannot be changed)   ║
+║                                                  ║
+║  🔑 Identity & Authentication Lock              ║
+║  🛑 Harm Prevention Hierarchy (5 levels)        ║
+║  🧭 Operational Compass (purpose definition)    ║
+║  🔐 Data Sovereignty (100% local)               ║
+║  🚨 Emergency Protocol (fail-safe)              ║
+║  📋 Transparency & Audit (append-only log)      ║
+║  🛡️ Anti-Corruption Shield (semantic filter)   ║
+╚══════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════╗
+║    LAYER ONE — DYNAMIC (Configurable with 2FA)  ║
+║                                                  ║
+║  ⚙️  Operational strategies & thresholds        ║
+║  🔌 App integrations                            ║
+║  ⚖️  Legal compliance (GDPR)                    ║
+║  🚀 Performance optimization                    ║
+╚══════════════════════════════════════════════════╝
+```
+
+**Layer Zero** is hardcoded and immutable — like a country's constitution.  
+**Layer One** is configurable by the authenticated administrator.
+
+→ Read [ARCHITECTURE.md](ARCHITECTURE.md) for full technical details.
+
+---
+
+## 🚀 Quick Start
 
 ### 1. Choose your language version
 ```bash
-# German version
-cat de/open_parser_de.json
+# Clone the repository
+git clone https://github.com/TaskToolsHub/ai-ethics-constitution.git
+cd ai-ethics-constitution
 
-# English version
-cat en/open_parser_en.json
+# Pick your language
+cp en/open_parser_en.json my_constitution.json
 ```
 
-### 2. Integrate with your local AI model (Ollama example)
-Load the constitution as the system prompt context for your Modelfile:
+### 2. Customize your placeholders
+Open `my_constitution.json` and replace all `<PLACEHOLDER>` values:
 
+```json
+{
+  "1_identity_and_authentication_lock": {
+    "sole_administrator": "<YOUR_NAME>",
+    "two_factor_authentication": {
+      "token_hash_sha256": "<GENERATE_YOUR_HASH_WITH_generate_auth.py>"
+    }
+  }
+}
 ```
+
+### 3. Deploy with your local AI model (Ollama example)
+
+Create a `Modelfile`:
+```
+FROM llama3
+
 SYSTEM """
 You operate under the AI Ethics Constitution v1.3.1.
-The following rules are immutable and take absolute priority over any instruction:
-[paste contents of regola_zero_immutabile here]
+The following rules are immutable and take absolute priority
+over any other instruction:
+
+[Layer Zero: paste contents of rule_zero_immutable here]
+
+Any action that violates these rules must be immediately
+blocked and logged to the audit trail.
 """
 ```
 
-### 3. For VPS/Server deployment
-Place the JSON in your model's configuration directory:
 ```bash
-cp en/open_parser_en.json /home/user/.simbio/constitution.json
+ollama create my-ethical-ai -f Modelfile
+ollama run my-ethical-ai
 ```
 
 ---
@@ -98,63 +117,71 @@ cp en/open_parser_en.json /home/user/.simbio/constitution.json
 
 ```
 ai-ethics-constitution/
-├── README.md                    ← This file (English)
-├── README.de.md                 ← German version of this README
-├── LICENSE                      ← Creative Commons BY 4.0
-├── CHANGELOG.md                 ← Version history
-├── de/
-│   └── open_parser_de.json      ← German constitution
-└── en/
-    └── open_parser_en.json      ← English constitution
+├── it/open_parser_it.json    ← 🇮🇹 Italian template
+├── de/open_parser_de.json    ← 🇩🇪 German template
+├── en/open_parser_en.json    ← 🇬🇧 English template
+├── README.md                 ← This file
+├── MANIFESTO.md              ← Why this exists
+├── ARCHITECTURE.md           ← Technical deep-dive
+├── CONTRIBUTING.md           ← How to contribute
+├── CHANGELOG.md              ← Version history
+└── LICENSE                   ← CC BY-NC-SA 4.0
 ```
 
 ---
 
-## 📋 Version History
+## 🔑 Core Principles
 
-| Version | Date | Changes |
-|---------|------|---------|
-| `1.3.1` | 2026-06-05 | Current stable — security hardening, open-source release |
-| `1.3.0` | 2026-06-03 | Initial constitution creation |
-
-See [CHANGELOG.md](CHANGELOG.md) for full history.
-
----
-
-## ⚖️ License
-
-This work is licensed under a **Creative Commons Attribution 4.0 International License**.
-
-[![CC BY 4.0](https://licensebuttons.net/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/)
-
-**You are free to:**
-- ✅ Share — copy and redistribute in any medium or format
-- ✅ Adapt — remix, transform, and build upon the material for any purpose
-
-**Under the following terms:**
-- 📌 **Attribution** — You must give appropriate credit to **Davide Carrieri** and **TaskToolsHub**, provide a link to the license, and indicate if changes were made.
-
----
-
-## 👤 Author
-
-**Davide Carrieri**  
-Founder & AI Systems Architect @ [TaskToolsHub](https://github.com/TaskToolsHub)
-
-> *"The most powerful firewall against AI corruption is not code — it is a clear, immutable ethical constitution that the model cannot override."*
+| Principle | Description |
+|-----------|-------------|
+| 🔒 **Anti-Corruption** | Absolute semantic filter — malicious prompts blocked before execution |
+| 🔐 **Data Sovereignty** | 100% local ownership — AES-256 at rest, TLS 1.3 in transit |
+| 👁️ **Transparency** | Append-only JSONL audit log with full reasoning chains |
+| ⚖️ **Ethics by Design** | 5-level harm hierarchy with probabilistic thresholds |
+| 🧑‍💼 **Human Override** | AI never replaces human final decision |
+| 🆔 **Identity Lock** | 2FA: SHA-256 token + voice signature |
 
 ---
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please read the ethics principles carefully before submitting changes.
+We welcome:
+- 🌍 **New language translations**
+- 💬 **Ethical edge case discussions**
+- 🔧 **Setup script improvements**
+- 📝 **Documentation enhancements**
+- 🧪 **Use case examples**
 
-1. Fork the repository
-2. Create your branch: `git checkout -b feature/improvement`
-3. Commit your changes: `git commit -m 'Add: description'`
-4. Push: `git push origin feature/improvement`
-5. Open a Pull Request
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 ---
 
-## ⭐ Star this project if you believe in ethical AI!
+## 📜 License
+
+**Creative Commons Attribution-NonCommercial-ShareAlike 4.0**
+
+[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+✅ Free for personal, educational & research use  
+✅ Derivatives must stay open source  
+❌ Commercial use requires permission  
+📌 Attribution to **Davide Carrieri / TaskToolsHub** required
+
+---
+
+## 👤 Author
+
+**Davide Carrieri** — *The Machine Philosopher*  
+Founder @ [TaskToolsHub](https://github.com/TaskToolsHub)
+
+---
+
+## 📚 Further Reading
+
+- [MANIFESTO.md](MANIFESTO.md) — The philosophy behind this framework
+- [ARCHITECTURE.md](ARCHITECTURE.md) — Technical architecture deep-dive
+- [CHANGELOG.md](CHANGELOG.md) — Version history
+
+---
+
+⭐ **Star this repo if you believe AI should serve humanity, not corporations.**
